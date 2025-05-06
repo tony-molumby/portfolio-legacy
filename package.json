@@ -6,7 +6,7 @@
     "gsap": "^3.6.1",
     "react": "^16.8.0-alpha.1",
     "react-dom": "^16.8.0-alpha.1",
-    "react-router-dom": "^4.3.1",
+    "react-router-dom": "^7.5.2",
     "react-scripts": "^4.0.3",
     "react-svg": "^7.2.4",
     "react-transition-group": "^2.5.3",
